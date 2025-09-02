@@ -1,4 +1,6 @@
-import { client } from "./db.js";
+import { client, connectDB } from "./db.js";
+
+await connectDB();
 
 export async function getTranslation(spanish) {
   const result = await client.query(
